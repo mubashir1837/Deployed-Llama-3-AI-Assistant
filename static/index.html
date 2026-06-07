@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium Llama 3 AI Chatbot built for sophisticated interactions.">
+    <title>Llama 3 AI Assistant</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css?v=3">
+    <!-- Phosphor Icons for elegant scalable icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <!-- Marked.js for Markdown parsing -->
+    <script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js"></script>
+</head>
+<body>
+    <div class="background">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+    
+    <div class="app-container">
+        <header class="header glass">
+            <div class="logo">
+                <i class="ph ph-sparkle"></i>
+                <h1>Llama 3 AI</h1>
+            </div>
+            <div class="status">
+                <span class="status-indicator online"></span>
+                <span class="status-text">Connected</span>
+            </div>
+        </header>
+
+        <main class="chat-container glass" id="chat-container">
+            <div class="message ai welcome-message">
+                <div class="avatar"><i class="ph ph-robot"></i></div>
+                <div class="content">
+                    <p>Hello! I am your Llama-3 AI Assistant. How can I help you today?</p>
+                </div>
+            </div>
+        </main>
+
+        <div class="input-area glass">
+            <form id="chat-form" class="input-form">
+                <textarea id="message-input" placeholder="Message Llama 3..." rows="1" required></textarea>
+                <button type="submit" id="send-btn" aria-label="Send message">
+                    <i class="ph ph-paper-plane-right"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="/static/script.js?v=3"></script>
+</body>
+</html>
