@@ -19,17 +19,17 @@ pinned: false
 
 <br/>
 
-## 🌟 About the Project
+## About the Project
 
 The **Llama 3 AI Assistant** is a modern, high-performance web application that provides a sleek interface for interacting with the cutting-edge `Meta-Llama-3-8B-Instruct` model. Built with an emphasis on both backend efficiency and frontend aesthetics, this project delivers a premium conversational experience.
 
-### 🚀 Live Demo
+### Live Demo
 You can experience the deployed application live on Hugging Face Spaces:  
-👉 **[Llama 3 AI Assistant - Live Demo](https://mubashir1837-llama-3-ai-assistant.hf.space)**
+**[Llama 3 AI Assistant - Live Demo](https://mubashir1837-llama-3-ai-assistant.hf.space)**
 
 ---
 
-## 🛠️ What I Used
+## What I Used
 
 This project leverages a modern, robust technology stack:
 
@@ -42,7 +42,7 @@ This project leverages a modern, robust technology stack:
 
 ---
 
-## 🏗️ How I Made It
+## How I Made It
 
 The development of this project followed a systematic approach from research to production deployment:
 
@@ -71,7 +71,7 @@ The development of this project followed a systematic approach from research to 
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 **Data Science Professional | Researcher | Bioinformatics, Genomics, Machine Learning, AI | Founder @TynexAI and @Code with Bismillah | Schema.org | DevOps and MLOps expert | Content Creator**
 
