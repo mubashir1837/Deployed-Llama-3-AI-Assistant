@@ -61,7 +61,7 @@ The development of this project followed a systematic approach from research to 
 
 ---
 
-## ⚡ What It Does
+## What It Does
 
 - **Intelligent Conversations**: Engages users in natural, sophisticated dialogue using Llama 3's advanced reasoning capabilities.
 - **Rich Text Rendering**: Accurately parses and displays Markdown, including structured tables, bold/italic text, and multi-language code snippets.
