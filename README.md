@@ -1,3 +1,11 @@
+---
+title: Llama 3 AI Assistant
+emoji: 🦙
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+pinned: false
+---
 # Llama 3 AI Chat Application
 
 I've successfully converted your Jupyter notebook into a full, production-ready web application using a modern tech stack and premium aesthetics.
