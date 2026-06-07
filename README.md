@@ -39,3 +39,5 @@ Then, open your web browser and go to:
 You will be greeted with the premium Llama-3 AI chat interface!
 
 # Deployed-Llama-3-AI-Assistant
+
+Live Demo: https://mubashir1837-llama-3-ai-assistant.hf.space
